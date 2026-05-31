@@ -38,7 +38,7 @@ class App{
                    } else if(currentScreen == Screen::MUSIC) {
                                 musicManager.render();
                  }
-                 drawStatusBar(24);  // ← har screen ke baad status bar render karna hai
+                 drawStatusBar(24);  // har screen ke baad status bar render karna hai
                 
         }
         void handleInput(char key){
